@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://cdnjs.cloudflare.com https://apis.google.com; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com; frame-src https://*.firebaseapp.com https://*.google.com; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="origin"><meta name="robots" content="noindex,nofollow"><style id="fb">html{display:none}
+/* ---- Ashokam: banana-leaf hero, idli steam, dosa roll ---- */
+.hero:before{opacity:.14;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M10 60C10 30 30 12 60 10 62 40 44 60 10 60Z' fill='%23fff'/%3E%3Cpath d='M10 60L50 20' stroke='%230f4d2e' stroke-width='1.5'/%3E%3C/svg%3E");background-size:80px 80px;animation:drift 40s linear infinite}
+@keyframes drift{to{background-position:160px 80px}}
+.scene{width:156px;height:126px;flex:none;z-index:1;animation:float 4s ease-in-out infinite}
+.scene .st{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;opacity:0;animation:steam 3s ease-out infinite}.scene .s2{animation-delay:1s}.scene .s3{animation-delay:2s}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}30%{opacity:.85}100%{opacity:0;transform:translateY(-12px)}}
+.scene .idl{transform-box:fill-box;transform-origin:50% 100%;animation:jig 3.2s ease-in-out infinite}.scene .idl.b{animation-delay:.6s}
+@keyframes jig{50%{transform:scale(1.05,.95)}}
+.scene .dosa{transform-box:fill-box;transform-origin:20% 90%;animation:roll 5s ease-in-out infinite}
+@keyframes roll{50%{transform:rotate(-3deg)}}
+.sp.cur i{animation:pulse 1.6s infinite,flip 2.4s ease-in-out infinite}
+@keyframes flip{0%,60%,100%{transform:rotateX(0)}80%{transform:rotateX(180deg)}}
+.cf.idl{font-size:0;width:26px;height:17px;background:radial-gradient(circle at 40% 30%,#fff,#e4dfc9);border-radius:50% 50% 10% 10%/90% 90% 10% 10%}
+.cf.dsa{font-size:0;width:24px;height:24px;border-radius:50%;background:conic-gradient(#f6c15c,#d98a2b,#f6c15c,#c8731f,#f6c15c)}
+.orb b{background:conic-gradient(#f6c15c,#d98a2b,#f6c15c,#c8731f,#f6c15c);box-shadow:inset 0 0 0 4px rgba(185,101,27,.35);animation:spinr 2.4s linear infinite}
+.orb i{border-top-color:#7fd69b}.orb i:after{background:#7fd69b;box-shadow:0 0 12px 3px #7fd69b}
+button.cx{background:transparent;color:#c0392b;border:1.5px solid #c0392b}button.cx:hover{box-shadow:0 6px 16px rgba(192,57,43,.3)}
+.tag.x{background:#c0392b;color:#fff}.card.off{opacity:.65;border-style:dashed}
+@media (prefers-color-scheme:dark){button.cx{background:transparent;color:#ff8a78;border-color:#ff8a78}}
+</style><script>if(self===top){document.getElementById("fb").remove()}else{top.location=self.location}</script><title>Ashokam - South Indian Restaurant</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Kalam:wght@700&family=Mukta:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0f4d2e;--g2:#07301c;--cr:#f1f6e4;--cd:#fcfdf5;--tx:#16301f;--mu:#5c7863;--au:#f2b53a;--ln:#d2dfc4;--ok:#2e9a52;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root{--cr:#08180f;--cd:#10281a;--tx:#eaf5e6;--mu:#9bbba4;--ln:#24452f}}
+*{box-sizing:border-box}body{margin:0;background:var(--cr);color:var(--tx);font:15px/1.45 Mukta,system-ui,sans-serif;padding-top:env(safe-area-inset-top,0px)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0}.sc{font-family:'Kalam',cursive;color:var(--au)}
+.w{max-width:680px;margin:0 auto;padding:0 16px 150px}.mu{color:var(--mu);font-size:13px}.row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.top{background:var(--g);color:#fff;position:sticky;top:0;z-index:20;padding:12px 16px}.top>div{max-width:680px;margin:auto;display:flex;align-items:center;gap:10px}
+.logo{flex:1;font:700 20px Fraunces,Georgia,serif}.logo small{display:block;font:500 9px Mukta,sans-serif;letter-spacing:.2em;opacity:.7}.logo span{display:inline-block;animation:sway 3s ease-in-out infinite}
+.chip{background:#ffffff1f;border-radius:99px;padding:5px 12px;font-size:13px}
+button{font:600 14px Mukta,sans-serif;border:0;border-radius:99px;padding:10px 18px;background:var(--g);color:#fff;cursor:pointer;transition:transform .15s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(15,77,46,.35)}button:active{transform:scale(.95)}
+button.au{background:var(--au);color:#3a2a08}button.g{background:transparent;color:var(--g);border:1.5px solid var(--g)}button.s{padding:6px 12px;font-size:13px}
+@media (prefers-color-scheme:dark){button{background:#1d6b3c}button.g{color:var(--au);border-color:var(--au)}button.au{background:var(--au)}}
+input,select{font:inherit;width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid var(--ln);background:var(--cd);color:var(--tx);margin:5px 0}input:focus{outline:0;border-color:var(--au);box-shadow:0 0 0 3px rgba(242,181,58,.3)}
+.card{background:var(--cd);border:1px solid var(--ln);border-radius:18px;padding:14px;margin:12px 0}
+.hero{background:radial-gradient(circle at 80% 30%,#2a7a46,var(--g) 60%,var(--g2));color:#fff;border-radius:22px;margin:14px 0;padding:24px 20px;display:flex;align-items:center;gap:8px;overflow:hidden;position:relative}
+.hero:before{content:'';position:absolute;inset:0;opacity:.8;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 90px 80px,#fff,transparent),radial-gradient(2px 2px at 170px 20px,#fff,transparent),radial-gradient(1.5px 1.5px at 240px 95px,#fff,transparent),radial-gradient(2px 2px at 310px 45px,#fff,transparent);background-size:340px 130px;animation:tw 2.6s ease-in-out infinite alternate}
+.hero .t{flex:1;z-index:1}.hero small{letter-spacing:.2em;font-size:10px;opacity:.75}.hero h1{font-size:28px;line-height:1.1;margin:6px 0}.hero .sc{font-size:38px;display:block;line-height:1}
+
+
+.mq{display:flex;gap:10px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.of{flex:none;max-width:260px;background:linear-gradient(135deg,var(--au),#f8dd9c);color:#3a2a08;border-radius:14px;padding:10px 14px;font-size:13px;font-weight:600}
+.chips,.tabs{display:flex;gap:8px;overflow-x:auto;margin:10px 0;scrollbar-width:none}.chips button,.tabs button{background:var(--cd);color:var(--tx);border:1px solid var(--ln);flex:none}.chips button.on,.tabs button.on{background:var(--g);color:#fff;border-color:var(--g)}
+.it{display:flex;align-items:center;gap:12px;background:var(--cd);border:1px solid var(--ln);border-radius:18px;padding:12px;margin:10px 0}.em{font-size:34px;width:62px;height:62px;border-radius:16px;background:var(--cr);display:grid;place-items:center}.inf{flex:1}.inf b{font:600 16px Fraunces,Georgia,serif}
+.tag{font-size:11px;background:var(--au);color:#3a2a08;border-radius:99px;padding:2px 8px;font-weight:600}.pr{font-weight:600}
+.qty{display:flex;align-items:center;gap:9px}.qty button{width:32px;height:32px;padding:0;font-size:18px}.qty b{min-width:18px;text-align:center}.bump{animation:bump .3s}
+.fu{animation:fu .5s both;animation-delay:calc(var(--i,0)*70ms)}.na .fu{animation:none}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--g);padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px))}.nav>div{max-width:680px;margin:auto;display:flex}
+.nav a{flex:1;text-align:center;color:#ffffffa0;font-size:11px;padding:6px 0;border-radius:14px;cursor:pointer;position:relative}.nav a i{display:block;font-style:normal;font-size:21px;transition:transform .3s}.nav a.on{color:var(--au);background:#ffffff14}.nav a.on i{transform:translateY(-3px) scale(1.2)}
+.bd{position:absolute;top:0;right:22%;background:var(--au);color:#3a2a08;border-radius:99px;font:700 10px Mukta,sans-serif;padding:1px 6px;display:none}
+#cb{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom,0px));max-width:648px;margin:auto;z-index:25;transform:translateY(140%);transition:transform .4s cubic-bezier(.2,1.4,.4,1)}#cb.show{transform:none}
+#cb div{background:var(--au);color:#3a2a08;border-radius:99px;padding:8px 8px 8px 20px;display:flex;justify-content:space-between;align-items:center;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.3)}#cb button{background:var(--g);color:#fff}
+.trk{position:relative;display:flex;justify-content:space-between;margin:18px 6px 6px}.trk:before,.trk u{content:'';position:absolute;top:19px;left:8%;height:4px;border-radius:4px;background:var(--ln)}.trk:before{right:8%}.trk u{background:var(--ok);width:calc(84%*var(--p));transition:width 1s}
+.sp{position:relative;z-index:1;text-align:center;font-size:11px;color:var(--mu);width:25%}.sp i{width:42px;height:42px;border-radius:50%;background:var(--cr);border:3px solid var(--ln);display:grid;place-items:center;margin:0 auto 4px;font-style:normal;font-size:18px}.sp.on i{border-color:var(--ok)}.sp.cur i{animation:pulse 1.6s infinite}.sp.on{color:var(--tx);font-weight:600}
+.ringw{position:relative;width:170px;height:170px;margin:6px auto}.ringw svg{transform:rotate(-90deg)}.ringw .c{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.ringw .c b{font:700 34px Fraunces,Georgia,serif}.ring{stroke-dasharray:339.3;animation:ring 1.4s ease-out both}
+.stamps{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:10px 0}.stamps b{width:38px;height:38px;border-radius:50%;border:2px dashed var(--au);display:grid;place-items:center;font-size:17px}.stamps b.on{background:var(--au);border-style:solid;animation:pop .5s both;animation-delay:calc(var(--i)*90ms)}
+.gift{background:linear-gradient(135deg,var(--g),#2a7a46);color:#fff;border-radius:18px;padding:16px;text-align:center;animation:glowm 2s infinite}
+.qr{display:inline-block;margin:8px;text-align:center;font-size:13px}.qr div{background:#fff;padding:6px;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:var(--cd);border:1px solid var(--ln);border-radius:16px;padding:12px 10px}.stat span{font-size:11px;color:var(--mu)}.stat b{display:block;font:700 18px Fraunces,Georgia,serif;margin:2px 0}.stat.hi{background:linear-gradient(135deg,var(--g),#2a7a46);color:#fff;border:0}.stat.hi span{color:#ffffffb0}
+.bars{display:flex;align-items:flex-end;gap:8px;height:150px;margin-top:10px}.bars div{flex:1;text-align:center;font-size:10px;color:var(--mu);display:flex;flex-direction:column;justify-content:flex-end;height:100%}.bars i{display:block;background:linear-gradient(var(--au),#dca94a);border-radius:8px 8px 0 0;min-height:3px;margin-bottom:4px;animation:grow .8s both}@keyframes grow{from{height:0!important}}
+.cf{position:fixed;top:-30px;z-index:99;pointer-events:none;animation:fall 2.2s linear forwards;font-size:22px}
+@keyframes fu{from{opacity:0;transform:translateY(18px)}}@keyframes pop{from{opacity:0;transform:scale(.4)}}@keyframes bump{50%{transform:scale(1.5)}}@keyframes float{50%{transform:translateY(-10px)}}@keyframes sway{50%{transform:rotate(12deg)}}
+@keyframes tw{from{opacity:.25}to{opacity:1}}@keyframes glowm{0%,100%{box-shadow:0 0 30px 6px rgba(247,217,138,.35)}50%{box-shadow:0 0 56px 16px rgba(247,217,138,.6)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(58,165,122,.6)}100%{box-shadow:0 0 0 14px transparent}}@keyframes ring{from{stroke-dashoffset:339.3}}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
+.ld{position:fixed;inset:0;z-index:300;display:none;place-items:center;background:rgba(7,30,18,.78);backdrop-filter:blur(5px)}.ld.on{display:grid;animation:fu .3s both}.lm{text-align:center;color:#fff}.lm p{margin:20px 0 0;font:600 15px Mukta,sans-serif;letter-spacing:.03em}.orb{position:relative;width:96px;height:96px;margin:auto}.orb b{position:absolute;inset:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffbe6,#f7d98a 55%,#dca94a);animation:glowm 1.6s ease-in-out infinite}.orb i{position:absolute;inset:0;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:var(--au);animation:spinr 1s linear infinite}.orb i:after{content:'';position:absolute;top:-7px;left:50%;margin-left:-6px;width:10px;height:10px;border-radius:50%;background:var(--au);box-shadow:0 0 12px 3px var(--au)}@keyframes spinr{to{transform:rotate(360deg)}}
+.anim .card,.anim .stat{animation:fu .45s both}.anim .stat:nth-child(2){animation-delay:.07s}.anim .stat:nth-child(3){animation-delay:.14s}.anim .card:nth-of-type(2){animation-delay:.06s}.anim .card:nth-of-type(3){animation-delay:.12s}.anim .card:nth-of-type(n+4){animation-delay:.18s}.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(15,77,46,.12)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---- Ashokam: banana-leaf hero, idli steam, dosa roll ---- */
+.hero:before{opacity:.14;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M10 60C10 30 30 12 60 10 62 40 44 60 10 60Z' fill='%23fff'/%3E%3Cpath d='M10 60L50 20' stroke='%230f4d2e' stroke-width='1.5'/%3E%3C/svg%3E");background-size:80px 80px;animation:drift 40s linear infinite}
+@keyframes drift{to{background-position:160px 80px}}
+.scene{width:156px;height:126px;flex:none;z-index:1;animation:float 4s ease-in-out infinite}
+.scene .st{fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;opacity:0;animation:steam 3s ease-out infinite}.scene .s2{animation-delay:1s}.scene .s3{animation-delay:2s}
+@keyframes steam{0%{opacity:0;transform:translateY(8px)}30%{opacity:.85}100%{opacity:0;transform:translateY(-12px)}}
+.scene .idl{transform-box:fill-box;transform-origin:50% 100%;animation:jig 3.2s ease-in-out infinite}.scene .idl.b{animation-delay:.6s}
+@keyframes jig{50%{transform:scale(1.05,.95)}}
+.scene .dosa{transform-box:fill-box;transform-origin:20% 90%;animation:roll 5s ease-in-out infinite}
+@keyframes roll{50%{transform:rotate(-3deg)}}
+.sp.cur i{animation:pulse 1.6s infinite,flip 2.4s ease-in-out infinite}
+@keyframes flip{0%,60%,100%{transform:rotateX(0)}80%{transform:rotateX(180deg)}}
+.cf.idl{font-size:0;width:26px;height:17px;background:radial-gradient(circle at 40% 30%,#fff,#e4dfc9);border-radius:50% 50% 10% 10%/90% 90% 10% 10%}
+.cf.dsa{font-size:0;width:24px;height:24px;border-radius:50%;background:conic-gradient(#f6c15c,#d98a2b,#f6c15c,#c8731f,#f6c15c)}
+.orb b{background:conic-gradient(#f6c15c,#d98a2b,#f6c15c,#c8731f,#f6c15c);box-shadow:inset 0 0 0 4px rgba(185,101,27,.35);animation:spinr 2.4s linear infinite}
+.orb i{border-top-color:#7fd69b}.orb i:after{background:#7fd69b;box-shadow:0 0 12px 3px #7fd69b}
+button.cx{background:transparent;color:#c0392b;border:1.5px solid #c0392b}button.cx:hover{box-shadow:0 6px 16px rgba(192,57,43,.3)}
+.tag.x{background:#c0392b;color:#fff}.card.off{opacity:.65;border-style:dashed}
+@media (prefers-color-scheme:dark){button.cx{background:transparent;color:#ff8a78;border-color:#ff8a78}}
+</style></head><body><div id="app"></div><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script type="module">
+/* =====================================================================
+   API KEYS - FILL THESE IN
+   Firebase console > Project settings > Your apps > Web app > SDK config.
+   Use the SAME values in admin.html and customer.html.
+   ===================================================================== */
+const firebaseConfig={
+   apiKey: "AIzaSyD4m_TxA4c5ovPLipEh7uwgGIHxymhJewU",
+  authDomain: "ashokam-60c95.firebaseapp.com",
+  projectId: "ashokam-60c95",
+  storageBucket: "ashokam-60c95.firebasestorage.app",
+  messagingSenderId: "839663892249",
+  appId: "1:839663892249:web:4a4bf6f947d3d84c807788",
+  measurementId: "G-G2XHHBTWG1"
+};
+/* Optional slots for later (not used yet): online payments, maps, WhatsApp alerts */
+const OTHER_KEYS={payment:"YOUR_PAYMENT_KEY",maps:"YOUR_MAPS_KEY",whatsapp:"YOUR_WHATSAPP_KEY"};
+const CFG_OK=!/^YOUR_/.test(firebaseConfig.apiKey);
+const NOKEY='<div class="card" style="border-color:#c0392b"><b>API keys missing</b><p class="mu" style="margin:6px 0 0">Open this file and paste your Firebase keys into <b>firebaseConfig</b> near the top of the script.</p></div>';
+const V="10.12.2";
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getFirestore,collection,doc,onSnapshot,addDoc,setDoc,updateDoc,deleteDoc,getDoc,query,orderBy,writeBatch} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+import {getAuth,onAuthStateChanged,signInWithEmailAndPassword,signOut,setPersistence,browserSessionPersistence} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const db=getFirestore(initializeApp(firebaseConfig)),auth=getAuth();setPersistence(auth,browserSessionPersistence).catch(()=>{});
+const ST=['Placed','Preparing','Ready','Served','Cancelled'],IC=['📝','🫓','🛎️','✅','❌'];
+const SCENE=`<svg class="scene" viewBox="0 0 160 126" aria-hidden="true"><defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6c15c"/><stop offset=".6" stop-color="#d98a2b"/><stop offset="1" stop-color="#b9651b"/></linearGradient><radialGradient id="ig" cx=".4" cy=".3" r=".8"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e2ddc6"/></radialGradient></defs><ellipse cx="80" cy="108" rx="76" ry="16" fill="#1d6b3c"/><ellipse cx="80" cy="106" rx="70" ry="13" fill="#2e9a52"/><path d="M14 106Q80 99 146 106" stroke="#7fd69b" stroke-width="1.6" fill="none"/><g class="dosa"><path d="M12 104 70 66Q80 61 85 69 88 78 77 84L20 110Q8 111 12 104Z" fill="url(#dg)"/><path d="M22 100 66 73M30 104 74 77" stroke="#b9651b" stroke-width="1.4" opacity=".5"/><ellipse cx="81" cy="74" rx="6" ry="10" transform="rotate(-32 81 74)" fill="#fff0c2" stroke="#d98a2b" stroke-width="1.5"/></g><g class="idl"><path d="M90 104Q90 80 106 80 122 80 122 104Z" fill="url(#ig)"/></g><g class="idl b"><path d="M118 104Q118 84 132 84 146 84 146 104Z" fill="url(#ig)"/></g><path class="st s1" d="M106 74q-6-7 0-14q6-7 0-14"/><path class="st s2" d="M133 78q-6-7 0-14q6-7 0-14"/><path class="st s3" d="M60 62q-5-7 0-13q5-7 0-13"/></svg>`;
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S={cafe:'Ashokam',offers:[],loy:{on:true,n:6,label:'Dosa'}},menu=[],orders=[],members=[],wins=[],ofil='pending',otoday=false,tab='dash',msg='',ready=false,keep={};
+const cfgRef=doc(db,'settings','config');let animNext=true;
+/* Orders are written by customers, so treat every field as untrusted: coerce types/lengths before rendering (stops stored XSS and broken-data crashes). */
+const cleanO=o=>({...o,uid:String(o.uid??''),no:String(o.no??'').replace(/\D/g,'').slice(0,8),table:String(o.table??'').slice(0,10),name:String(o.name??'').slice(0,60),phone:String(o.phone??'').replace(/\D/g,'').slice(0,10),total:Number(o.total)||0,st:Math.min(4,Math.max(0,Math.floor(+o.st)||0)),items:(Array.isArray(o.items)?o.items:[]).slice(0,20).map(i=>({id:String(i?.id??''),n:String(i?.n??'').slice(0,60),q:Math.min(99,Math.max(0,Math.floor(+i?.q)||0)),p:Number(i?.p)||0,free:!!i?.free}))});
+const hdr=r=>`<div class="top"><div><div class="logo"><span>🌿</span> ${esc(S.cafe)}<small>ADMIN DASHBOARD</small></div>${r}</div></div>`;
+function render(){document.body.classList.toggle('anim',animNext);animNext=false;const root=$('#app');if(!ready){root.innerHTML=hdr('')+`<div class="w"><div class="hero fu"><div class="t"><small>STAFF ONLY</small><h1>Ashokam <span class="sc">Kitchen</span></h1></div>${SCENE}</div>${CFG_OK?'':NOKEY}<div class="card"><h2>Admin login</h2><p class="mu">${esc(msg)||'Sign in with the email and password you created in Firebase Authentication.'}</p><input id="em" type="email" autocomplete="username" placeholder="Email"><input id="pw" type="password" autocomplete="current-password" placeholder="Password"><button onclick="login()">Sign in</button></div></div>`;return}
+ const tabs=[['dash','📊 Dashboard'],['orders','📋 Orders'],['menu','🍽️ Menu'],['offers','🏷️ Offers'],['loyalty','🎁 Loyalty'],['wheel','🎡 Wheel'],['qr','🔳 Table QRs']];let b='';
+ if(tab=='dash'){const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN'),sum=L=>L.reduce((s,o)=>s+(o.total||0),0),dt=o=>o.t?.toDate?o.t.toDate():new Date(),
+  d0=new Date();d0.setHours(0,0,0,0);const w0=new Date(d0);w0.setDate(w0.getDate()-6);const m0=new Date(d0.getFullYear(),d0.getMonth(),1),
+  sv=orders.filter(o=>o.st==3),T=sv.filter(o=>dt(o)>=d0),W=sv.filter(o=>dt(o)>=w0),M=sv.filter(o=>dt(o)>=m0),open=orders.filter(o=>o.st<3),
+  days=Array.from({length:7},(_,k)=>{const s=new Date(d0);s.setDate(s.getDate()-(6-k));const e=new Date(s);e.setDate(e.getDate()+1);return {l:k==6?'Today':s.toLocaleDateString([], {weekday:'short'}),v:sum(sv.filter(o=>dt(o)>=s&&dt(o)<e))}}),mx=Math.max(1,...days.map(d=>d.v)),
+  cnt={};M.forEach(o=>o.items.forEach(i=>{if(!i.free)cnt[i.n]=(cnt[i.n]||0)+i.q}));const top=Object.entries(cnt).sort((x,y)=>y[1]-x[1]).slice(0,5);
+  const best=L=>{const c={};L.forEach(o=>o.items.forEach(i=>{if(!i.free)c[i.n]=(c[i.n]||0)+i.q}));const e=Object.entries(c).sort((x,y)=>y[1]-x[1])[0];return e?`<b>${esc(e[0])}</b><span>${e[1]} sold</span>`:'<b>–</b><span>No sales yet</span>'};
+  b=`<div class="grid"><div class="stat hi"><span>Today</span><b>${inr(sum(T))}</b><span>${T.length} orders</span></div><div class="stat"><span>Last 7 days</span><b>${inr(sum(W))}</b><span>${W.length} orders</span></div><div class="stat"><span>This month</span><b>${inr(sum(M))}</b><span>${M.length} orders</span></div></div>
+  <div class="grid" style="margin-top:8px"><div class="stat"><span>Avg order (month)</span><b>${M.length?inr(sum(M)/M.length):'₹0'}</b></div><div class="stat"><span>Open orders</span><b>${open.length}</b><span>${inr(sum(open))} pending</span></div><div class="stat"><span>All-time</span><b>${inr(sum(sv))}</b><span>${sv.length} served</span></div></div>
+  <div class="card"><h3>🏆 Most selling item</h3><div class="grid" style="margin-top:10px"><div class="stat hi"><span>Today</span>${best(T)}</div><div class="stat"><span>Last 7 days</span>${best(W)}</div><div class="stat"><span>This month</span>${best(M)}</div></div><div class="stat" style="margin-top:8px"><span>All time</span>${best(sv)}</div></div>
+  <div class="card"><h3>Last 7 days revenue</h3><div class="bars">${days.map(d=>`<div><span style="color:var(--tx);font-weight:600">${d.v?inr(d.v):''}</span><i style="height:${Math.max(3,d.v/mx*100)}px"></i>${d.l}</div>`).join('')}</div></div>
+  <div class="card"><h3>Top sellers this month</h3>${top.map(([n,q],i)=>`<div class="row" style="margin:8px 0"><span>${i+1}. ${esc(n)}</span><b>${q} sold</b></div>`).join('')||'<span class="mu">No served orders yet this month.</span>'}</div>
+  <p class="mu">Revenue counts <b>Served</b> orders only, by the time they were placed. Orders still in progress appear under “Open orders”.</p>`}
+ if(tab=='orders'){const t0=new Date();t0.setHours(0,0,0,0);const dt=o=>o.t?.toDate?o.t.toDate():new Date(),base=orders.filter(o=>!otoday||dt(o)>=t0),
+  F={all:base,pending:base.filter(o=>o.st<3),done:base.filter(o=>o.st==3),cancelled:base.filter(o=>o.st==4)},L=F[ofil],rev=L.filter(o=>o.st<4).reduce((s,o)=>s+(o.total||0),0);curList=L;
+  b=`<div class="tabs">${[['pending','Not completed'],['done','Completed'],['cancelled','Cancelled'],['all','All orders']].map(f=>`<button class="s ${ofil==f[0]?'on':''}" onclick="setOF('${f[0]}')">${f[1]} (${F[f[0]].length})</button>`).join('')}<button class="s ${otoday?'on':''}" onclick="togToday()">📅 Today only</button></div>
+  <div class="card row"><span class="mu">${otoday?"Today's":'All-time'} ${ofil=='cancelled'?'cancelled':ofil=='pending'?'not completed':ofil=='done'?'completed':'total'} orders</span><span><b>${L.length}</b> orders · <b>₹${rev}</b></span></div>${L.length?`<button class="s au" style="margin-bottom:6px" onclick="dlAll()">⬇ Download these ${L.length} orders (PDF)</button>`:''}`+
+  (L.length?L.map(o=>`<div class="card ${o.st==4?'off':''}"><div class="row"><b>#${o.no} · Table ${esc(o.table)}</b><span class="tag ${o.st==4?'x':''}">${ST[o.st]}</span></div><div class="mu">${esc(o.name)} · ${esc(o.phone)} · ${dt(o).toLocaleString([], {day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</div><div>${o.items.map(i=>`${i.q}× ${esc(i.n)}${i.free?' 🎁':''}`).join(', ')} — <b>₹${o.total}</b></div><button class="g s" style="margin-top:8px" onclick="dlInv('${o.id}')">⬇ Invoice (PDF)</button>${o.st==3?'<div class="mu" style="margin-top:8px">🔒 Served: locked, cannot be changed</div>':o.st==4?'<div class="mu" style="margin-top:8px">❌ Cancelled: locked, cannot be changed</div>':`<div class="tabs">${ST.slice(0,4).map((s,k)=>`<button class="s ${o.st==k?'on':''}" onclick="setSt('${o.id}',${k})">${IC[k]} ${s}</button>`).join('')}</div><button class="cx s" onclick="cancelOrder('${o.id}')">✕ Cancel order</button>`}</div>`).join(''):'<p class="mu">No orders match this filter.</p>')}
+ if(tab=='menu')b=(menu.length?'':`<div class="card"><p class="mu">Your menu is empty.</p><button onclick="seed()">Load sample menu & settings</button></div>`)+menu.map(m=>`<div class="card row"><div>${m.e||''} <b>${esc(m.n)}</b> ₹${m.p} <span class="mu">${esc(m.c)}</span></div><div class="row"><label class="mu"><input type="checkbox" style="width:auto" ${m.loy?'checked':''} onchange="tg('${m.id}',this.checked)"> loyalty</label><button class="g s" onclick="delM('${m.id}')">✕</button></div></div>`).join('')+`<div class="card"><h3>Add item</h3><input id="me" placeholder="Emoji e.g. 🫓" maxlength="4"><input id="mn" placeholder="Item name"><input id="mp" type="number" placeholder="Price ₹"><input id="mc" placeholder="Category (Dosa, Idli &amp; Vada…)"><button onclick="addM()">Add item</button></div>`;
+ if(tab=='offers')b=(S.offers||[]).map((o,i)=>`<div class="card row"><span>${esc(o)}</span><button class="g s" onclick="delO(${i})">✕</button></div>`).join('')+`<div class="card"><h3>New offer banner</h3><input id="of" placeholder="e.g. 20% off all sweets today!"><button onclick="addO()">Publish offer</button></div>`;
+ if(tab=='loyalty')b=`<div class="card"><label class="row"><h3>Loyalty program</h3><input type="checkbox" style="width:auto" ${S.loy.on?'checked':''} onchange="saveL(this.checked)"></label><p class="mu">After N eligible items, the customer unlocks a gift box and spins the prize wheel (set prizes in the Wheel tab). Tick “loyalty” per item in Menu.</p><label class="mu">Buy this many (N)</label><input id="ln" type="number" min="1" value="${S.loy.n}"><label class="mu">Reward label</label><input id="ll" value="${esc(S.loy.label)}"><button onclick="saveL()">Save loyalty settings</button></div><div class="card"><h3>Members</h3>${members.map(c=>`<div class="row mu" style="margin:6px 0"><span>${esc(c.name||'')} · ${esc(c.phone||c.id)}</span><span>${(c.paid||0)}/${S.loy.n} · 🎁 ${c.rewards||0}</span></div>`).join('')||'<span class="mu">None yet</span>'}</div>`;
+ if(tab=='wheel'){const W=S.wheel||[];b=`<div class="card"><h3>Wheel prizes</h3><p class="mu">Customers who complete ${S.loy.n} loyalty items open a gift and spin. Every slice has an equal chance; add a prize twice to make it more likely, or add “Try Again” for a no-win slice. Minimum 2 prizes.</p>${W.map((w,i)=>`<div class="row" style="margin:8px 0"><span>${esc(w)}</span><button class="g s" onclick="delW(${i})">✕</button></div>`).join('')||'<span class="mu">No prizes yet.</span>'}${W.length<2?`<button class="g" onclick="seedW()" style="margin:8px 0">Load sample prizes</button>`:''}<input id="wp" placeholder="e.g. Free Filter Kaapi" maxlength="20"><button onclick="addW()">Add prize</button></div><div class="card"><h3>Winners</h3>${wins.map(w=>`<div class="row" style="margin:8px 0"><span><b>${esc(w.prize)}</b><br><span class="mu">${esc(w.name)} · ${esc(w.phone)}</span></span>${w.status=='claimed'?'<span class="tag">Claimed</span>':`<button class="s" onclick="claim('${w.id}')">Mark claimed</button>`}</div>`).join('')||'<span class="mu">No spins yet.</span>'}</div>`}
+ if(tab=='qr')b=`<div class="card"><label class="mu">Restaurant name</label><input value="${esc(S.cafe)}" onchange="setCafe(this.value)"><label class="mu">Number of tables</label><input id="tn" type="number" value="6" min="1" max="50"><button onclick="qrs()">Generate QR codes</button><div id="qrs"></div></div>`;
+ root.innerHTML=hdr(`<button class="s au" onclick="adminLogout()">Sign out</button>`)+`<div class="w"><h2 style="margin:16px 0 0">Dashboard</h2><div class="tabs">${tabs.map(t=>`<button class="${tab==t[0]?'on':''}" onclick="setTab('${t[0]}')">${t[1]}</button>`).join('')}</div>${b}</div>`}
+
+/* ----- PDF invoice (works in both admin & customer) ----- */
+let curList=[];
+const rs=n=>'₹'+Number(n||0).toLocaleString('en-IN'),odt=o=>o.t?.toDate?o.t.toDate():new Date(),
+ fdt=d=>d.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'})+', '+d.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'});
+const TH='padding:10px 12px;background:#0f4d2e;color:#fff;font-size:12px;font-weight:600;',TD='padding:10px 12px;border-bottom:1px solid #dde8d0;font-size:13px;';
+const mrpOf=o=>o.items.reduce((s,i)=>s+(i.free?0:i.q*i.p),0);
+function itemsTable(o){return `<table style="width:100%;border-collapse:collapse"><tr><th style="${TH}width:34px">#</th><th style="${TH}">Item</th><th style="${TH}text-align:center">Qty</th><th style="${TH}text-align:right">MRP</th><th style="${TH}text-align:right">Amount</th></tr>`+
+ o.items.map((i,k)=>`<tr><td style="${TD}">${k+1}</td><td style="${TD}">${esc(i.n)}${i.free?' <span style="color:#2e9a52;font-size:11px">(Free gift)</span>':''}</td><td style="${TD}text-align:center">${i.q}</td><td style="${TD}text-align:right">${rs(i.p)}</td><td style="${TD}text-align:right;font-weight:600">${i.free?'FREE':rs(i.q*i.p)}</td></tr>`).join('')+`</table>`}
+function totalsBox(o){const m=mrpOf(o),d=m-(o.total||0);return `<div style="margin-top:14px;margin-left:auto;width:260px;font-size:13px"><div style="display:flex;justify-content:space-between;padding:5px 0"><span>Total MRP</span><span>${rs(m)}</span></div>${d>0?`<div style="display:flex;justify-content:space-between;padding:5px 0;color:#2e9a52"><span>Discount</span><span>− ${rs(d)}</span></div>`:''}<div style="display:flex;justify-content:space-between;padding:10px 12px;margin-top:6px;background:#0f4d2e;color:#fff;border-radius:8px;font-weight:700;font-size:15px"><span>Total</span><span>${rs(o.total)}</span></div></div>`}
+function invHTML(list){const one=list.length==1,o0=list[0],cafe=esc(S.cafe),
+ head=`<div style="background:#0f4d2e;color:#fff;padding:28px 36px;display:flex;justify-content:space-between;align-items:center"><div><div style="font:700 26px Fraunces,Georgia,serif">🌿 ${cafe}</div><div style="font-size:10px;letter-spacing:.2em;opacity:.75;margin-top:5px">SOUTH INDIAN KITCHEN</div></div><div style="text-align:right"><div style="font:700 26px Fraunces,Georgia,serif;color:#f2b53a;letter-spacing:.08em">${one?'INVOICE':'ORDER STATEMENT'}</div><div style="font-size:12px;opacity:.85;margin-top:5px">${one?'No. INV-'+esc(o0.no):list.length+' orders · '+fdt(new Date())}</div></div></div><div style="height:5px;background:#f2b53a"></div>`;
+ let body='';
+ if(one){body=`<div style="display:flex;justify-content:space-between;gap:20px;margin-bottom:22px"><div><div style="font-size:11px;color:#5c7863;letter-spacing:.1em">BILLED TO</div><div style="font:600 18px Fraunces,Georgia,serif;margin:4px 0">${esc(o0.name||'')}</div><div style="font-size:13px">📞 ${esc(o0.phone||'')}</div></div><div style="text-align:right;font-size:13px;line-height:1.7"><div><span style="color:#5c7863">Date:</span> ${fdt(odt(o0))}</div><div><span style="color:#5c7863">Order:</span> #${esc(o0.no)}</div><div><span style="color:#5c7863">Table:</span> ${esc(o0.table||'-')}</div><div><span style="color:#5c7863">Status:</span> ${ST[o0.st]}</div></div></div>${itemsTable(o0)}${totalsBox(o0)}`}
+ else{body=list.map(o=>`<div style="margin-bottom:22px"><div style="background:#f1f6e4;border-radius:8px;padding:10px 12px;margin-bottom:6px;font-size:13px;display:flex;justify-content:space-between"><span><b>#${esc(o.no)}</b> · ${esc(o.name||'')} · ${esc(o.phone||'')}</span><span style="color:#5c7863">${fdt(odt(o))} · Table ${esc(o.table||'-')} · ${ST[o.st]}</span></div>${itemsTable(o)}<div style="text-align:right;font-weight:700;font-size:13px;margin-top:6px">Order total: ${rs(o.total)}</div></div>`).join('')+
+  `<div style="display:flex;justify-content:space-between;padding:12px 14px;background:#0f4d2e;color:#fff;border-radius:8px;font-weight:700;font-size:16px"><span>Grand total (${list.length} orders)</span><span>${rs(list.reduce((s,o)=>s+(o.total||0),0))}</span></div>`}
+ return `<div style="font-family:Mukta,system-ui,sans-serif;color:#16301f;background:#fff;width:794px">${head}<div style="padding:28px 36px 20px">${body}</div><div style="padding:0 36px 28px;text-align:center;font-size:12px;color:#5c7863"><div style="border-top:1px dashed #d2dfc4;padding-top:14px">Thank you for dining at ${cafe}! 🌿 · This is a computer-generated invoice.</div></div></div>`}
+async function makePDF(list,fname){if(!list.length)return alert('No orders to download.');if(!window.html2canvas||!window.jspdf)return alert('PDF library is still loading. Please check your internet and try again.');
+ const host=document.createElement('div');host.style.cssText='position:fixed;left:-10000px;top:0;width:794px;background:#fff';host.innerHTML=invHTML(list);document.body.appendChild(host);
+ try{if(document.fonts?.ready)await document.fonts.ready;const c=await html2canvas(host,{scale:2,backgroundColor:'#ffffff',useCORS:true}),pdf=new window.jspdf.jsPDF('p','pt','a4'),pw=pdf.internal.pageSize.getWidth(),ph=pdf.internal.pageSize.getHeight(),pch=Math.floor(c.width*ph/pw);
+  for(let off=0,p=0;off<c.height;off+=pch,p++){const s=document.createElement('canvas');s.width=c.width;s.height=Math.min(pch,c.height-off);const x=s.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,s.width,s.height);x.drawImage(c,0,off,c.width,s.height,0,0,c.width,s.height);if(p)pdf.addPage();pdf.addImage(s.toDataURL('image/jpeg',.95),'JPEG',0,0,pw,s.height*pw/c.width)}
+  pdf.save(fname)}catch(e){alert('Could not create PDF: '+e.message)}finally{host.remove()}}
+const dlInv=id=>{const o=orders.find(x=>x.id==id);if(o)return makePDF([o],'Invoice-'+o.no+'.pdf')},
+ dlAll=()=>makePDF(curList,'Orders-'+new Date().toISOString().slice(0,10)+'.pdf');
+function start(){
+ onSnapshot(query(collection(db,'orders'),orderBy('t','desc')),s=>{orders=s.docs.map(d=>cleanO({id:d.id,...d.data()}));render()});
+ onSnapshot(collection(db,'menu'),s=>{menu=s.docs.map(d=>({id:d.id,...d.data()}));render()});
+ onSnapshot(query(collection(db,'wins'),orderBy('t','desc')),s=>{wins=s.docs.map(d=>({id:d.id,...d.data()}));render()});
+ onSnapshot(collection(db,'customers'),s=>{members=s.docs.map(d=>({id:d.id,...d.data()}));render()});
+ onSnapshot(cfgRef,s=>{if(s.exists())S={...S,...s.data()};render()})}
+onAuthStateChanged(auth,async u=>{if(!u||u.isAnonymous){ready=false;return render()}
+ const a=await getDoc(doc(db,'admins',u.uid));if(!a.exists()){msg='This account does not have admin access.';ready=false;return render()}
+ if(!keep.on){keep.on=1;start()}ready=true;animNext=true;idleReset();render()});
+Object.assign(window,{render,dlInv,dlAll,adminLogout(){return signOut(auth)},setCafe(v){v=String(v).trim().slice(0,40);if(v)return setDoc(cfgRef,{cafe:v},{merge:true})},
+ setTab(v){tab=v;animNext=true;render()},setOF(v){ofil=v;render()},togToday(){otoday=!otoday;render()},
+ async login(){try{await signInWithEmailAndPassword(auth,$('#em').value,$('#pw').value)}catch(e){msg=e.code=='auth/too-many-requests'?'Too many attempts. Please wait a few minutes and try again.':'Sign-in failed. Check your email and password.';render()}},
+ addW(){const v=$('#wp').value.trim().slice(0,20);if(v)return setDoc(cfgRef,{wheel:[...(S.wheel||[]),v]},{merge:true})},
+ delW:i=>setDoc(cfgRef,{wheel:S.wheel.filter((_,k)=>k!=i)},{merge:true}),
+ seedW:()=>setDoc(cfgRef,{wheel:['Free Filter Kaapi','Free Medu Vada','10% Off','Free Rava Kesari','Free Idli (2 pcs)','Try Again']},{merge:true}),
+ claim:id=>updateDoc(doc(db,'wins',id),{status:'claimed'}),
+ async setSt(id,s){const o=orders.find(x=>x.id==id);if(!o||o.st>=3)return alert('Served or cancelled orders are locked and cannot be changed.');
+  try{if(s!=3)return await updateDoc(doc(db,'orders',id),{st:s});
+   const find=i=>menu.find(x=>x.id==i.id)||menu.find(x=>x.n==i.n),exp=o.items.reduce((t,i)=>{const m=find(i);return t+(m?i.q*m.p:NaN)},0);
+   if(!confirm((exp!==o.total?'WARNING: order total is Rs '+o.total+' but the current menu says '+(isNaN(exp)?'(an item is not on the menu)':'Rs '+exp)+'.\n\n':'')+'Mark this order as Served? It cannot be changed afterwards.'))return;
+   /* Loyalty stamps are awarded here, by staff, when the order is served - customers cannot write their own stamps. */
+   const ordRef=doc(db,'orders',id),L=S.loy,cr=o.uid?doc(db,'customers',o.uid):null;let upd=null;
+   if(L.on&&L.n>0&&cr){const cs=await getDoc(cr);if(cs.exists()){let p=Number(cs.data().paid)||0,r=Number(cs.data().rewards)||0;o.items.forEach(i=>{const m=find(i);if(m?.loy){p+=i.q;while(p>=L.n){p-=L.n;r++}}});upd={paid:p,rewards:r}}}
+   try{const b=writeBatch(db);b.update(ordRef,{st:3});if(upd)b.update(cr,upd);await b.commit()}
+   catch(e1){/* atomic save refused: serve the order on its own, then try the stamps separately so the cause is clear */
+    await updateDoc(ordRef,{st:3});
+    if(upd){try{await updateDoc(cr,upd)}catch(e2){alert('Order marked Served, but the loyalty stamps could not be saved ('+e2.message+'). Check that your Firestore rules let staff update customers (paid, rewards).')}}}
+  }catch(e){alert(e.message)}},
+ async cancelOrder(id){const o=orders.find(x=>x.id==id);if(!o)return;if(o.st>=3)return alert('Served or cancelled orders cannot be cancelled.');
+  if(!confirm('Cancel order #'+o.no+' (Table '+o.table+', Rs '+o.total+')?\n\nThe customer will see it as Cancelled. This cannot be undone.'))return;
+  try{await updateDoc(doc(db,'orders',id),{st:4})}catch(e){alert('Could not cancel the order: '+e.message)}},
+ tg:(id,v)=>updateDoc(doc(db,'menu',id),{loy:v?1:0}),
+ delM:id=>deleteDoc(doc(db,'menu',id)),
+ addM(){const n=$('#mn').value.trim().slice(0,60),p=Math.round(+$('#mp').value*100)/100;if(!n||!(p>0)||p>100000)return;return addDoc(collection(db,'menu'),{n,p,e:($('#me').value||'🍽️').slice(0,8),c:($('#mc').value||'Tiffin').trim().slice(0,30),loy:0})},
+ addO(){const v=$('#of').value.trim().slice(0,120);if(v)return setDoc(cfgRef,{offers:[...(S.offers||[]),v]},{merge:true})},
+ delO:i=>setDoc(cfgRef,{offers:S.offers.filter((_,k)=>k!=i)},{merge:true}),
+ saveL(on){const n=Math.min(50,Math.max(1,Math.floor(+($('#ln')?.value)||S.loy.n))),label=String($('#ll')?.value||S.loy.label).slice(0,20);return setDoc(cfgRef,{loy:{on:on??S.loy.on,n,label}},{merge:true})},
+ async seed(){const b=writeBatch(db);b.set(cfgRef,{cafe:'Ashokam',offers:['🌿 Sunday special: free filter kaapi with any dosa','⭐ Idli + vada combo, 4–6 PM'],loy:{on:true,n:6,label:'Dosa'},wheel:['Free Filter Kaapi','Free Medu Vada','10% Off','Free Rava Kesari','Free Idli (2 pcs)','Try Again']},{merge:true});
+  [['Plain Dosa',60,'🫓','Dosa',1],['Masala Dosa',90,'🫓','Dosa',1],['Rava Dosa',85,'🫓','Dosa',1],['Idli (2 pcs)',40,'🍚','Idli & Vada',0],['Ghee Podi Idli',70,'🍚','Idli & Vada',0],['Medu Vada',50,'🍩','Idli & Vada',0],['Ven Pongal',70,'🍲','Rice',0],['Filter Kaapi',30,'☕','Beverages',0],['Badam Milk',45,'🥛','Beverages',0],['Rava Kesari',50,'🍮','Sweets',0]].forEach(([n,p,e,c,loy])=>b.set(doc(collection(db,'menu')),{n,p,e,c,loy}));await b.commit()},
+ qrs(){const n=Math.min(50,Math.max(1,Math.floor(+$('#tn').value)||6)),box=$('#qrs');box.innerHTML='';const base=location.href.split('?')[0].replace(/admin\.html$/,'customer.html');
+  for(let i=1;i<=n;i++){const d=document.createElement('div');d.className='qr';const q=document.createElement('div');d.appendChild(q);d.append('Table '+i);box.appendChild(d);new QRCode(q,{text:base+'?table='+i,width:110,height:110})}}});
+/* ----- security: sign the admin out after 30 minutes without activity ----- */
+let idleT;function idleReset(){clearTimeout(idleT);if(ready)idleT=setTimeout(()=>{msg='Signed out after 30 minutes of inactivity.';signOut(auth)},30*60*1000)}
+['click','keydown','touchstart','mousemove'].forEach(e=>addEventListener(e,idleReset,{passive:true}));
+/* ----- loading overlay for login and every save/update/PDF task ----- */
+let ldN=0;
+function loading(on,msg){let el=$('#ld');if(!el){el=document.createElement('div');el.id='ld';el.className='ld';el.innerHTML='<div class="lm"><div class="orb"><i></i><b></b></div><p id="ldm"></p></div>';document.body.appendChild(el)}
+ if(on){ldN++;$('#ldm').textContent=msg||'Loading…'}else ldN=Math.max(0,ldN-1);el.classList.toggle('on',ldN>0)}
+['login:Signing you in…','setSt:Updating order…','tg:Saving…','delM:Removing item…','addM:Adding item…','addO:Publishing offer…','delO:Removing offer…','saveL:Saving loyalty settings…','seed:Loading sample data…','addW:Adding prize…','delW:Removing prize…','seedW:Loading sample prizes…','cancelOrder:Cancelling order…','claim:Marking as claimed…','dlInv:Creating invoice…','dlAll:Creating PDF…'].forEach(x=>{
+ const [k,m]=x.split(':'),f=window[k];if(typeof f!='function')return;
+ window[k]=async function(...a){let sh=false,t;const show=()=>{sh=true;loading(1,m)};if(k=='login'){msg='';show()}else t=setTimeout(show,150);
+  try{await Promise.race([Promise.resolve(f.apply(this,a)),new Promise(r=>setTimeout(r,20000))]);
+   if(k=='login'){const s0=Date.now();while(!ready&&!msg&&Date.now()-s0<10000)await new Promise(r=>setTimeout(r,100))}}
+  finally{clearTimeout(t);if(sh)loading(0)}}});
+render();
+</script></body></html>
